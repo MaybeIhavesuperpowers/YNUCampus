@@ -1,0 +1,13 @@
+*.blend[0-9]*
+*.blend@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+__pycache__/
+*.py[cod]
+*.sln
+.DS_Store
+Thumbs.db
